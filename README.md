@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="./assets/banner.svg" alt="Naman Barkiya — Applied AI Engineer" width="100%" />
+<img src="./assets/banner.svg" alt="Sameer Kumar — Full Stack Developer · Applied AI" width="100%" />
 
 <br/>
 
@@ -29,9 +29,11 @@
 ┌─────────────────────────────────────────────────────────────────────┐
 │                                                                     │
 │   Name        Sameer Kumar                                          │
-│   Title       Full Stack Developer                                  │
+│   Title       Full Stack Developer · Applied AI                     │
+│   Experience  4.5+ years, web and mobile                            │
 │   Location    India                                                 │
-│   Focus       Applied AI · Full-Stack · Product Building            │
+│   Studying    M.Tech CSE, IIT Patna (2026–present)                  │
+│   Focus       Applied AI · Full-Stack · Real-time IoT               │
 │                                                                     │
 │   Philosophy  "Ship fast. Ship often. Make AI do the boring stuff." │
 │                                                                     │
@@ -53,17 +55,20 @@
     </tr>
   </thead>
   <tbody>
-      <tr>
-      <td><strong>Full Stack Developer</strong></td>
-      <td><a href="https://atsuyatech.com/"><code>Atsuya</code></a></td>
-      <td>Developed IoT-enabled asset management platforms using React, React Native, Spring Boot, Kafka, and AI analytics for real-time monitoring.
-</td>
+    <tr>
+      <td><strong>Software Engineer</strong><br/><sub>Jul 2026 – Present</sub></td>
+      <td><code>Goldmine Advertisement</code></td>
+      <td>Building a multi-tenant marketing analytics platform with Laravel, Vue 3 and Python, including a local-LLM insights service and a tool-calling data agent. Also built an accessible, SEO-friendly content portal with ASP.NET MVC.</td>
     </tr>
     <tr>
-      <td><strong>Full Stack Developer</strong></td>
+      <td><strong>Full Stack Developer</strong><br/><sub>Jan 2023 – Jul 2026</sub></td>
+      <td><a href="https://atsuyatech.com/"><code>Atsuya Technologies</code></a></td>
+      <td>Built IoT asset monitoring and tracking platforms with React, React Native, Spring Boot, Kafka and WebSockets, with offline-capable ticketing and interactive dashboards.</td>
+    </tr>
+    <tr>
+      <td><strong>Full Stack Developer</strong><br/><sub>Jan 2022 – Nov 2022</sub></td>
       <td><code>TrippleAtt</code></td>
-      <td>Developed a grocery delivery platform with Android, Razorpay, Google Maps, and admin dashboard, streamlining ordering, payments, tracking, and operations.
-</td>
+      <td>Developed an Android grocery delivery app with Razorpay payments and Google Maps tracking, plus its admin dashboard.</td>
     </tr>
   </tbody>
 </table>
@@ -72,34 +77,13 @@
 
 <img src="./assets/divider.svg" width="100%" />
 
-## What I Build
+## Featured Work
 
-<table>
-  <tr>
-    <!-- <td width="50%" valign="top">
-      <h4>🧠 Applied AI</h4>
-      <p>
-        <img src="https://img.shields.io/badge/LLM_Integration-E8734A?style=flat-square" />&nbsp;
-        <img src="https://img.shields.io/badge/Prompt_Engineering-E8734A?style=flat-square" />&nbsp;
-        <img src="https://img.shields.io/badge/RAG_Pipelines-E8734A?style=flat-square" />&nbsp;
-        <img src="https://img.shields.io/badge/Agent_Architectures-E8734A?style=flat-square" />&nbsp;
-        <img src="https://img.shields.io/badge/Function_Calling-E8734A?style=flat-square" />&nbsp;
-        <img src="https://img.shields.io/badge/AI_Ad_Optimization-E8734A?style=flat-square" />
-      </p>
-    </td> -->
-    <td width="50%" valign="top">
-      <h4>🚀 Product Engineering</h4>
-      <p>
-        <img src="https://img.shields.io/badge/SaaS_Products-2A2A2A?style=flat-square&labelColor=2A2A2A" />&nbsp;
-        <img src="https://img.shields.io/badge/Scalable_APIs-2A2A2A?style=flat-square&labelColor=2A2A2A" />&nbsp;
-        <img src="https://img.shields.io/badge/Real--time_Systems-2A2A2A?style=flat-square&labelColor=2A2A2A" />&nbsp;
-        <img src="https://img.shields.io/badge/Open_Source_Templates-2A2A2A?style=flat-square&labelColor=2A2A2A" />&nbsp;
-        <img src="https://img.shields.io/badge/Production_Deploys-2A2A2A?style=flat-square&labelColor=2A2A2A" />&nbsp;
-        <img src="https://img.shields.io/badge/MVP_Prototyping-2A2A2A?style=flat-square&labelColor=2A2A2A" />
-      </p>
-    </td>
-  </tr>
-</table>
+- 🧠 **AI insights service** — FastAPI running open-source LLMs locally through Ollama, with schema-validated output.
+- 💬 **"Ask your data" agent** — tool-calling chat with read-only, tenant-isolated access and no free-form SQL.
+- 📊 **Marketing analytics platform** — SEO, GA4 and reputation reporting with automated PowerPoint exports.
+- 📡 **IoT asset monitoring** — event-driven backend on Kafka with live web and mobile dashboards.
+- ♿ **Accessible web portal** — 100+ pages built to WCAG 2.2 A/AA guidelines.
 
 <br/>
 
@@ -117,49 +101,67 @@
     </tr>
   </thead>
   <tbody>
-    <!-- <tr>
-      <td><strong>AI & Data</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-E8734A?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/LangChain-E8734A?style=flat-square&logo=langchain&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenAI-E8734A?style=flat-square&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-E8734A?style=flat-square&logo=fastapi&logoColor=white" />
-      </td>
-    </tr> -->
     <tr>
-      <td><strong>Frontend</strong></td>
+      <td><strong>Languages</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/TypeScript-2A2A2A?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-2A2A2A?style=flat-square&logo=react&logoColor=white" />
-        <img src="https://img.shields.io/badge/Next.js-2A2A2A?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-2A2A2A?style=flat-square&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/Redux-2A2A2A?style=flat-square&logo=redux&logoColor=white" />
+        <img src="https://img.shields.io/badge/Java-2A2A2A?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/JavaScript-2A2A2A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/TypeScript-2A2A2A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Python-2A2A2A?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PHP-2A2A2A?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/C%23-2A2A2A?style=flat-square" alt="C#" />
+        <img src="https://img.shields.io/badge/SQL-2A2A2A?style=flat-square" alt="SQL" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Frontend &amp; Mobile</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/React-2A2A2A?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/React_Native-2A2A2A?style=flat-square&logo=react&logoColor=white" alt="React Native" />
+        <img src="https://img.shields.io/badge/Vue_3-2A2A2A?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+        <img src="https://img.shields.io/badge/Bootstrap-2A2A2A?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/jQuery-2A2A2A?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
+        <img src="https://img.shields.io/badge/Chart.js-2A2A2A?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+        <img src="https://img.shields.io/badge/Apache_ECharts-2A2A2A?style=flat-square&logo=apacheecharts&logoColor=white" alt="Apache ECharts" />
       </td>
     </tr>
     <tr>
       <td><strong>Backend</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/Node.js-2A2A2A?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express-2A2A2A?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring Boot-2A2A2A?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-2A2A2A?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/Laravel-2A2A2A?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/FastAPI-2A2A2A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Django-2A2A2A?style=flat-square&logo=django&logoColor=white" alt="Django" />
+        <img src="https://img.shields.io/badge/ASP.NET_MVC-2A2A2A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
+        <img src="https://img.shields.io/badge/Kafka-2A2A2A?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+        <img src="https://img.shields.io/badge/WebSockets-2A2A2A?style=flat-square" alt="WebSockets" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>AI / LLM</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Ollama-2A2A2A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+        <img src="https://img.shields.io/badge/Tool--Calling_Agents-2A2A2A?style=flat-square" alt="Tool-Calling Agents" />
+        <img src="https://img.shields.io/badge/Pydantic-2A2A2A?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
+        <img src="https://img.shields.io/badge/TFLite-2A2A2A?style=flat-square&logo=tensorflow&logoColor=white" alt="TFLite" />
       </td>
     </tr>
     <tr>
       <td><strong>Databases</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/PostgreSQL-2A2A2A?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-2A2A2A?style=flat-square&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-2A2A2A?style=flat-square&logo=firebase&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-2A2A2A?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-2A2A2A?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/PostgreSQL-2A2A2A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Firebase-2A2A2A?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
       </td>
     </tr>
     <tr>
-      <td><strong>DevOps</strong></td>
+      <td><strong>Cloud &amp; DevOps</strong></td>
       <td>
-        <img src="https://img.shields.io/badge/Docker-2A2A2A?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/AWS-2A2A2A?style=flat-square&logo=amazonaws&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vercel-2A2A2A?style=flat-square&logo=vercel&logoColor=white" />
-        <img src="https://img.shields.io/badge/Git-2A2A2A?style=flat-square&logo=git&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS_EC2-2A2A2A?style=flat-square" alt="AWS EC2" />
+        <img src="https://img.shields.io/badge/Docker-2A2A2A?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2A2A2A?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/Jenkins-2A2A2A?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+        <img src="https://img.shields.io/badge/Git-2A2A2A?style=flat-square&logo=git&logoColor=white" alt="Git" />
       </td>
     </tr>
   </tbody>
@@ -169,6 +171,15 @@
 
 <br/>
 
+
+<img src="./assets/divider.svg" width="100%" />
+
+## Education
+
+- **M.Tech, Computer Science and Engineering** — Indian Institute of Technology, Patna (2026 – present)
+- **B.Tech, Computer Science and Engineering** — Katihar Engineering College (2018 – 2022)
+
+<br/>
 
 <!-- SNAKE -->
 <div align="center">
@@ -186,12 +197,12 @@
 ## Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sameer2506&count_private=true&include_all_commits=true&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D0D0D&title_color=E8734A&icon_color=E8734A" alt="GitHub Stats" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=sameer2506&theme=github-dark-blue&hide_border=true&background=0D0D0D&ring=E8734A&fire=E8734A&currStreakLabel=E8734A&sideLabels=888888&sideNums=F5F5F5&currStreakNum=F5F5F5&dates=555555" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameer2506&count_private=true&layout=compact&theme=github_dark&hide_border=true&bg_color=0D0D0D&title_color=E8734A" alt="Top Languages" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sameer2506&theme=github_dark&utcOffset=5.5" alt="Commit Activity" />
 </div>
 
@@ -210,8 +221,3 @@
   <img src="https://komarev.com/ghpvc/?username=sameer2506&style=flat-square&color=E8734A&labelColor=0D0D0D&label=VIEWS" alt="Profile views" />
 
 </div>
-
-<!---
-namanbarkiya/namanbarkiya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
